@@ -14,14 +14,6 @@ I'm a frontend developer with **4+ years of professional software development ex
 
 I care about clean architecture, maintainable code, responsive interfaces and practical performance optimization. I enjoy solving complex problems, collaborating with teams and continuously improving how software is built.
 
-## Contribution activity
-
-<p align="center">
-  <a href="https://github.com/Iqbalhassan-1#js-contribution-activity-description"><img width="100%" src="https://ghchart.rshah.org/2f81f7/Iqbalhassan-1" alt="GitHub contribution heatmap" /></a>
-</p>
-
-<sub>This heatmap shows publicly accessible contributions and may be cached. <a href="https://github.com/Iqbalhassan-1#js-contribution-activity-description">View the native GitHub contribution calendar</a>.</sub>
-
 ## Tech stack
 
 ### Core technologies
