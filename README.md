@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/iqbalhassan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:emiqball111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Iqbal" /></a>
+  <a href="https://github.com/Iqbalhassan-1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
 ## Professional summary
@@ -43,6 +44,13 @@ Software Engineer with **4+ years of frontend engineering experience** and contr
 | CI/CD workflows | GitHub Actions, automated build and deployment workflows |
 | Cloud platforms | AWS, Microsoft Azure |
 | Continuous learning | Docker and containerization fundamentals, DevOps best practices |
+
+### AI-assisted development
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-181717?style=flat-square) ![Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-333333?style=flat-square) ![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square)
+
+- **AI coding tools & agents:** Claude, Cursor, OpenAI Codex, OpenCode and Google Antigravity
+- **Development workflows:** AI-assisted implementation, code review, refactoring, debugging, testing and documentation, with human review and validation.
 
 ### Engineering practices
 
