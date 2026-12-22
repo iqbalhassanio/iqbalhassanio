@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/iqbalhassan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:emiqball111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Iqbal" /></a>
   <a href="https://github.com/Iqbalhassan-1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://iqbalhassan-1.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-0F766E?style=flat-square&logo=astro&logoColor=white" alt="View live portfolio" /></a>
 </p>
 
 ## Professional summary
