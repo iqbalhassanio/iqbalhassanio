@@ -10,22 +10,17 @@
 
 ## About me
 
-I'm a frontend developer with **4+ years of professional software development experience**, focused on modern JavaScript applications with React and Next.js. My professional experience includes **En Route Technologies LLC**, where I contribute to scalable, dependable products.
+I'm a frontend developer with **4+ years of professional software development experience**, focused on modern JavaScript applications with React and Next.js.
 
 I care about clean architecture, maintainable code, responsive interfaces and practical performance optimization. I enjoy solving complex problems, collaborating with teams and continuously improving how software is built.
 
-## GitHub analytics & contribution activity
-
-<p align="center">
-  <a href="https://github.com/Iqbalhassan-1?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Iqbalhassan-1&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1729&amp;title_color=69BAFF&amp;text_color=E6EDF3&amp;icon_color=69BAFF&amp;rank_icon=github" alt="GitHub statistics" /></a>
-  <a href="https://github.com/Iqbalhassan-1?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iqbalhassan-1&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1729&amp;title_color=69BAFF&amp;text_color=E6EDF3" alt="Most used languages in public repositories" /></a>
-</p>
+## Contribution activity
 
 <p align="center">
   <a href="https://github.com/Iqbalhassan-1#js-contribution-activity-description"><img width="100%" src="https://ghchart.rshah.org/2f81f7/Iqbalhassan-1" alt="GitHub contribution heatmap" /></a>
 </p>
 
-<sub>These cards show publicly accessible activity and may be cached; private contributions are not included. <a href="https://github.com/Iqbalhassan-1#js-contribution-activity-description">View the native GitHub contribution calendar</a>.</sub>
+<sub>This heatmap shows publicly accessible contributions and may be cached. <a href="https://github.com/Iqbalhassan-1#js-contribution-activity-description">View the native GitHub contribution calendar</a>.</sub>
 
 ## Tech stack
 
