@@ -1,77 +1,52 @@
 <h1 align="center">Iqbal Hassan</h1>
-<p align="center"><strong>Frontend Software Engineer &nbsp; · &nbsp; React.js / Next.js / TypeScript</strong></p>
-<p align="center">Building scalable enterprise applications, real-time dashboards and data-driven user experiences.</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/iqbalhassan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:emiqball111@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Iqbal" /></a>
-</p>
 
----
+<p align="center"><strong>Software Engineer · Frontend, Backend & Cloud Delivery</strong></p>
+<p align="center">Building scalable web applications, real-time dashboards and maintainable software.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/iqbalhassan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:emiqball111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Iqbal" /></a>
+</p>
 
 ## Professional summary
 
-Frontend Software Engineer with **4+ years of experience** delivering scalable, high-performance web applications using React.js, Next.js, TypeScript and Redux. I have contributed to **13+ production platforms** across fleet management, IoT telematics, fintech, aviation, logistics, HR tech and workshop management, supporting international markets in Saudi Arabia, the UAE, Ukraine and West Africa.
-
-My expertise covers end-to-end frontend delivery, from reusable UI architecture and API integration to real-time maps, data visualization and payment workflows. I prioritize performance, maintainability, responsive design and reliable collaboration.
+Software Engineer with **4+ years of frontend engineering experience** and contributions to **13+ production platforms**. My core expertise is React.js, Next.js and TypeScript, complemented by backend development with Node.js, NestJS and MongoDB. I focus on reusable architecture, responsive interfaces, API integration, performance and reliable software delivery.
 
 ## Technical expertise
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&amp;logo=redux&amp;logoColor=white" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0284C7?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-</p>
+### Frontend engineering
 
-| Engineering area | Skills & technologies |
-| :--- | :--- |
-| **Languages** | JavaScript (ES6+), TypeScript, HTML5, CSS3 |
-| **Frontend development** | React.js, Next.js, React Hooks |
-| **State & server data** | Redux, Redux Toolkit, Zustand, React Query (TanStack Query) |
-| **UI & styling** | Tailwind CSS, Bootstrap, React-Bootstrap, Ant Design, Chakra UI, responsive design |
-| **Maps & visualization** | Leaflet.js, D3.js, Sankey diagrams, real-time dashboards |
-| **API & payment integrations** | REST APIs, Stripe, Firebase, event streaming, real-time updates |
-| **Cloud & development tools** | AWS, Azure, Git, GitHub, Bitbucket |
-| **Engineering practices** | Performance optimization, caching, pagination, code review, Agile |
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0284C7?style=flat-square&logo=tailwindcss&logoColor=white)
 
-## Professional experience
+| Area | Technologies |
+| --- | --- |
+| Core frontend | React.js, Next.js, TypeScript, JavaScript (ES6+), React Hooks, HTML5, CSS3 |
+| State & server data | Redux Toolkit, Redux, Zustand, TanStack Query |
+| UI systems | Tailwind CSS, Ant Design, Chakra UI, Bootstrap, React-Bootstrap |
+| Data visualization | D3.js, Leaflet.js, Sankey diagrams, real-time dashboards |
 
-### Frontend Engineer · Jan 2024 – Present
+### Backend & databases
 
-- Own and develop frontend modules for enterprise fleet, telematics, fintech and mobility platforms.
-- Build real-time vehicle and delivery tracking, interactive maps, operational dashboards and financial reporting interfaces.
-- Deliver reusable components, multi-step forms, role-based dashboards and data-heavy workflows for workshop management, passenger booking and recruitment.
-- Integrate REST APIs and live updates to support reliable operational workflows.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-### Frontend Engineer · Jun 2022 – Dec 2023
+- **Server-side development:** Node.js, NestJS, TypeScript
+- **Database:** MongoDB, document-based data modeling
+- **API & integrations:** REST APIs, Firebase, Stripe, event streaming and real-time updates
 
-- Delivered large-scale web applications within cross-functional teams, emphasizing performance, code quality and maintainability.
-- Led D3.js Sankey visualizations for regional energy-flow datasets and optimized rendering for large datasets.
-- Improved performance of a B2B search application by **50%** through caching and pagination optimization.
-- Integrated payment and event-streaming features, secure frontend role management and aviation emissions-reporting interfaces.
+### DevOps & cloud
 
-## Domain experience
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) 
 
-| Domain | Frontend capabilities |
-| :--- | :--- |
-| Fleet management & IoT | Live tracking, telemetry, asset management, map-based dashboards |
-| Fintech & payments | Financial reporting, invoicing, Stripe checkout |
-| Logistics & mobility | Driver assignment, routing, scheduling, booking and dispatch |
-| Enterprise SaaS | Workshop operations, work orders, job cards, role-based workflows |
-| HR tech | Recruitment portals, candidate pipelines, search and filtering |
-| Aviation & energy | Emissions-reporting interfaces, interactive data visualizations |
+| Area | Technologies & practices |
+| --- | --- |
+| Version control | Git, GitHub, Bitbucket, branching and code reviews |
+| CI/CD workflows | GitHub Actions, automated build and deployment workflows |
+| Cloud platforms | AWS, Microsoft Azure |
+| Continuous learning | Docker and containerization fundamentals, DevOps best practices |
 
-## Education
+### Engineering practices
 
-**Bachelor of Science in Computer Science** · 2021
-
-Foundation in data structures and algorithms, database management systems and web engineering.
-
-## Let's connect
-
-- [LinkedIn](https://www.linkedin.com/in/iqbalhassan/) · [Email](mailto:emiqball111@gmail.com)
-
----
-<p align="center"><sub>Clean architecture. Reliable delivery. Continuous improvement.</sub></p>
+- Modular architecture, reusable components and maintainable code
+- Performance optimization, caching and pagination
+- Responsive design, real-time interfaces and API integration
+- Code reviews, Agile collaboration and continuous improvement
