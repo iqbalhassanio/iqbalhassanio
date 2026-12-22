@@ -1,104 +1,62 @@
-<h1 align="center">Hi , I'm Iqbal Hassan <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Iqbal Hassan</h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer;React.Js|Next.Js;Always+In+Learning+Mode&center=true&width=500&height=50"></a>
+  <strong>Frontend Developer · React.js · Next.js · JavaScript &amp; TypeScript</strong>
 </p>
-<hr/>
-<h4 align="center">
-I am a Frontend Developer specializing in JavaScript, with over 4 years of professional experience in software development. My expertise lies in working with technologies like React and Next, I am currently employed at En Route Technologies LLC, where I am dedicated to crafting scalable and dependable applications.
-<br /><br />
-Currently working with leading technologies and tools including Javascript | React.js | Next.js | Redux | React-Query | React-Form | HTML | CSS | SCSS | TailwindCss | LESS | Micro-Frontends | MUI | ANT design | Bootstrap | Rest API | Context API | Formik | Git | Agile |
-<br /><br />
-I have a diverse background, having worked in various industries and with companies both large and small. My ideal work environment is one that presents daily challenges and opportunities for growth. I am deeply passionate about learning new skills and am always eager to expand my expertise. Additionally, I am highly focused on improving code efficiency. Feel free to connect with me on LinkedIn for more information about my professional journey.
-LinkedIn: https://www.linkedin.com/in/iqbalhassan/ 
-</h4>
-<br>
-## 🛠️ My Skills
-### 👉 Programming languages
-<p align="left">
-  &emsp;
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img alt="C" src="https://img.shields.io/badge/C%20-%232370ED.svg?logo=c&logoColor=white">
-  </a>
-  &emsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank">
-    <img alt="C++" src="https://img.shields.io/badge/C++%20-%2300599C.svg?logo=c%2B%2B&logoColor=white">
-  </a>
-  &emsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black">
-   </a>
-  &emsp;
+<p align="center">
+  Building scalable, reliable and user-focused web applications.
 </p>
-### 👉 Frontend Development
-<p align="left">
-  &emsp;
-  <a href="https://www.w3.org/html/" target="_blank">
-   <img alt="HTML" src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?logo=html5&logoColor=white">
-  </a>
-  &emsp;
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white">
-  </a>
-   &emsp;
-  <a href="https://getbootstrap.com" target="_blank">
-    <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white"/>
-  </a>
-   &emsp;
-  <a href="https://mui.com/" target="_blank">
-    <img alt="Material" src="https://img.shields.io/badge/Material%20UI-%23FF9A00.svg?style=flat&logo=material-ui&logoColor=blue"/>
-  </a>
-   &emsp;
-  <a href="https://ant.design/" target="_blank">
-    <img alt="Ant" src="https://img.shields.io/badge/Ant%20Design-%23FF9A00.svg?style=flat&logo=ant-design&logoColor=pink"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/iqbalhassan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:emiqball111@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Iqbal" /></a>
 </p>
-### 👉 Databases & Cloud Hosting
-<p align="left">
-  &emsp;
-    <a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-%2300f.svg?style=flat&llogo=mysql&logoColor=white"></a>
-  &emsp;
-    <a href="https://www.sqlite.org/"><img alt="SQLite" src ="https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white"/></a>
-  &emsp;
-    <a href="https://www.github.com"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?style=flat&llogo=github&logoColor=white"></a>
-  &emsp;
-    <a href="https://www.mongodb.com/"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%23FF9A00.svg?style=flat&logo=mongodb&logoColor=green"></a>
-</p>
-### 👉Frameworks
-<p align="left">
-    &emsp;
-  <a href="https://reactjs.org/" target="_blank">
-    <img alt="React Js" src="https://img.shields.io/badge/React-js-%23FF9A00.svg?style=flat&logo=react&logoColor=blue"/>
-  </a>
-    &emsp;
-  <a href="https://nextjs.org/" target="_blank">
-    <img alt="Next Js" src="https://img.shields.io/badge/Next-js-%23FF9A00.svg?style=flat&logo=next.js&logoColor=black"/>
-  </a>
-    &emsp;
-  <a href="https://www.adobe.com/in/products/photoshop-lightroom.html" target="_blank">
-    <img alt="Node Js" src="https://img.shields.io/badge/Node-Js-%2300f.svg?style=flat&logo=node&logoColor=white"/>
-  </a>
-   &emsp;
-  <a href="https://www.adobe.com/in/products/premiere.html" target="_blank">
-   <img alt="Express Js" src="https://img.shields.io/badge/Express-js-%2300f.svg?style=flat&logo=expressjs&logoColor=white"/>
-  </a>
- </p>
-### 👉 Software & Tools
-<p>
-  &emsp;
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23FF0000.svg?logo=git&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Codepen" src="https://img.shields.io/badge/Codepen-000000.svg?logo=codepen&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="CodeSandBox" src="https://img.shields.io/badge/CodeSandBox-000000.svg?logo=codesandbox&logoColor=white"></a>
-  
- 
-  &emsp;
-    <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white"></a>
-  &emsp;
-</p>
-<br/>
 
-<br/>
-- 📫 How to reach me? Well here is my email emiqball111@gmail.com
+---
+
+## About me
+
+I'm a frontend developer with **4+ years of professional software development experience**, focused on modern JavaScript applications with React and Next.js. My professional experience includes **En Route Technologies LLC**, where I contribute to scalable, dependable products.
+
+I care about clean architecture, maintainable code, responsive interfaces and practical performance optimization. I enjoy solving complex problems, collaborating with teams and continuously improving how software is built.
+
+## Tech stack
+
+### Core technologies
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&amp;logo=redux&amp;logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query" />
+</p>
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | React.js, Next.js, HTML5, CSS3, SCSS, LESS |
+| **State & forms** | Redux, Context API, TanStack Query, React form libraries, Formik |
+| **UI & design systems** | Tailwind CSS, Material UI, Ant Design, Bootstrap |
+| **Architecture & APIs** | Micro-frontends, reusable components, REST APIs |
+| **Backend & databases** | Node.js, Express.js, MongoDB, MySQL, SQLite |
+| **Tools & workflow** | Git, GitHub, GitHub Pages, VS Code, CodePen, CodeSandbox, Agile |
+| **Other languages** | C, C++ |
+
+## Engineering focus
+
+- **Frontend architecture:** reusable, modular and scalable applications.
+- **User experience:** responsive, accessible interfaces and consistent design systems.
+- **Performance:** efficient rendering, state management and API integration.
+- **Code quality:** readable code, testing and reliable development workflows.
+
+## Currently exploring
+
+I'm expanding my full-stack engineering skills in **Node.js, TypeScript, NestJS, MongoDB, automated testing and CI/CD**, with a focus on production-ready systems and long-term maintainability.
+
+## Let's connect
+
+- **LinkedIn:** [linkedin.com/in/iqbalhassan](https://www.linkedin.com/in/iqbalhassan/)
+- **Email:** [emiqball111@gmail.com](mailto:emiqball111@gmail.com)
+
+---
+
+<p align="center"><sub>Clean code. Thoughtful design. Continuous improvement.</sub></p>
